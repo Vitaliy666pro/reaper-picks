@@ -1,187 +1,173 @@
 {
-  "name": "UFC 334: Gane vs. Hokit",
-  "date": "2026-11-14",
+  "name": "UFC Fight Night: Prochazka vs. Stirling",
+  "date": "2026-11-21",
   "bouts": [
     {
-      "id": "gane_hokit_1",
+      "id": "prochazka_stirling_1",
       "order": 1,
-      "weight_class": "Heavyweight",
+      "weight_class": "Light Heavyweight",
       "main_card": true,
       "red": {
-        "name": "Ciryl Gane",
-        "odds": 1.482
+        "name": "Jiri Prochazka",
+        "odds": 2.498
       },
       "blue": {
-        "name": "Josh Hokit",
-        "odds": 2.721
+        "name": "Navajo Stirling",
+        "odds": 1.559
       }
     },
     {
-      "id": "harrison_nunes_2",
+      "id": "sterling_vallejos_2",
       "order": 2,
-      "weight_class": "Women's Bantamweight",
+      "weight_class": "Featherweight",
       "main_card": true,
       "red": {
-        "name": "Kayla Harrison",
-        "odds": 1.595
+        "name": "Aljamain Sterling",
+        "odds": 2.048
       },
       "blue": {
-        "name": "Amanda Nunes",
-        "odds": 2.412
+        "name": "Kevin Vallejos",
+        "odds": 1.794
       }
     },
     {
-      "id": "borralho_belgaroui_3",
+      "id": "hooker_ortega_3",
       "order": 3,
-      "weight_class": "Middleweight",
+      "weight_class": "Lightweight",
       "main_card": true,
       "red": {
-        "name": "Caio Borralho",
-        "odds": 1.625
+        "name": "Dan Hooker",
+        "odds": 1.53
       },
       "blue": {
-        "name": "Yousri Belgaroui",
-        "odds": 2.333
+        "name": "Brian Ortega",
+        "odds": 2.579
       }
     },
     {
-      "id": "medic_holland_4",
+      "id": "horiguchi_almabayev_4",
       "order": 4,
-      "weight_class": "Welterweight",
-      "main_card": true,
-      "red": {
-        "name": "Uros Medic",
-        "odds": 1.623
-      },
-      "blue": {
-        "name": "Kevin Holland",
-        "odds": 2.343
-      }
-    },
-    {
-      "id": "hasan_gurule_5",
-      "order": 5,
       "weight_class": "Flyweight",
       "main_card": true,
       "red": {
-        "name": "Bilal Hasan",
-        "odds": 1.092
+        "name": "Kyoji Horiguchi",
+        "odds": 1.507
       },
       "blue": {
-        "name": "Luis Gurule",
-        "odds": 7.744
+        "name": "Asu Almabayev",
+        "odds": 2.643
       }
     },
     {
-      "id": "thompson_radtke_6",
+      "id": "cannonier_aliskerov_5",
+      "order": 5,
+      "weight_class": "Middleweight",
+      "main_card": true,
+      "red": {
+        "name": "Jared Cannonier",
+        "odds": 3.453
+      },
+      "blue": {
+        "name": "Ikram Aliskerov",
+        "odds": 1.328
+      }
+    },
+    {
+      "id": "topuria_luna_6",
       "order": 6,
+      "weight_class": "Bantamweight",
+      "main_card": false,
+      "red": {
+        "name": "Aleksandre Topuria",
+        "odds": 1.354
+      },
+      "blue": {
+        "name": "Santiago Luna",
+        "odds": 3.292
+      }
+    },
+    {
+      "id": "gaziev_teixeira_7",
+      "order": 7,
+      "weight_class": "Heavyweight",
+      "main_card": false,
+      "red": {
+        "name": "Shamil Gaziev",
+        "odds": 1.514
+      },
+      "blue": {
+        "name": "Tallison Teixeira",
+        "odds": 2.63
+      }
+    },
+    {
+      "id": "albazi_costa_8",
+      "order": 8,
+      "weight_class": "Flyweight",
+      "main_card": false,
+      "red": {
+        "name": "Amir Albazi",
+        "odds": 1.926
+      },
+      "blue": {
+        "name": "Alessandro Costa",
+        "odds": 1.901
+      }
+    },
+    {
+      "id": "matthews_abdullayev_9",
+      "order": 9,
       "weight_class": "Welterweight",
       "main_card": false,
       "red": {
-        "name": "Stephen Thompson",
-        "odds": 1.715
+        "name": "Jake Matthews",
+        "odds": 1.393
       },
       "blue": {
-        "name": "Charles Radtke",
-        "odds": 2.166
+        "name": "Tahir Abdullayev",
+        "odds": 3.062
       }
     },
     {
-      "id": "dober_duncan_7",
-      "order": 7,
-      "weight_class": "Lightweight",
-      "main_card": false,
-      "red": {
-        "name": "Drew Dober",
-        "odds": 2.553
-      },
-      "blue": {
-        "name": "Chris Duncan",
-        "odds": 1.536
-      }
-    },
-    {
-      "id": "miller_mckinney_8",
-      "order": 8,
-      "weight_class": "Lightweight",
-      "main_card": false,
-      "red": {
-        "name": "Jim Miller",
-        "odds": 2.744
-      },
-      "blue": {
-        "name": "Terrance McKinney",
-        "odds": 1.474
-      }
-    },
-    {
-      "id": "johnson_almeida_9",
-      "order": 9,
-      "weight_class": "Middleweight",
-      "main_card": false,
-      "red": {
-        "name": "Donte Johnson",
-        "odds": 1.533
-      },
-      "blue": {
-        "name": "Cesar Almeida",
-        "odds": 2.566
-      }
-    },
-    {
-      "id": "gordon_costa_10",
+      "id": "motta_fan_10",
       "order": 10,
       "weight_class": "Lightweight",
       "main_card": false,
       "red": {
-        "name": "Jared Gordon",
-        "odds": 4.044
+        "name": "Nikolas Motta",
+        "odds": 2.447
       },
       "blue": {
-        "name": "Melquizael Costa",
-        "odds": 1.25
+        "name": "Dom Mar Fan",
+        "odds": 1.579
       }
     },
     {
-      "id": "chiasson_mesquita_11",
+      "id": "nurgozhay_lorenz_11",
       "order": 11,
-      "weight_class": "Women's Bantamweight",
+      "weight_class": "Light Heavyweight",
       "main_card": false,
       "red": {
-        "name": "Macy Chiasson",
-        "odds": 3.083
+        "name": "Diyar Nurgozhay",
+        "odds": 1.395
       },
       "blue": {
-        "name": "Bia Mesquita",
-        "odds": 1.388
+        "name": "Alik Lorenz",
+        "odds": 3.073
       }
     },
     {
-      "id": "alatengheili_diaz_12",
+      "id": "yousaf_mitchell_12",
       "order": 12,
-      "weight_class": "Bantamweight",
-      "main_card": false,
-      "red": {
-        "name": "Alatengheili",
-        "odds": 4.161
-      },
-      "blue": {
-        "name": "Juan Diaz",
-        "odds": 1.24
-      }
-    },
-    {
-      "id": "elder_sanches_13",
-      "order": 13,
       "weight_class": "Lightweight",
       "main_card": false,
       "red": {
-        "name": "Evan Elder",
-        "odds": 1.98
+        "name": "Shoaib Yousaf",
+        "odds": 2.173
       },
       "blue": {
-        "name": "Samuel Sanches",
-        "odds": 1.842
+        "name": "John Mitchell",
+        "odds": 1.717
       }
     }
   ]
