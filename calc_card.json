@@ -1,201 +1,145 @@
 {
-  "name": "UFC Fight Night: Adesanya vs. Kopylov",
-  "date": "2026-12-05",
+  "name": "UFC 335: Oliveira vs. Lopes",
+  "date": "2026-12-12",
   "bouts": [
     {
-      "id": "adesanya_kopylov_1",
+      "id": "oliveira_lopes_1",
       "order": 1,
-      "weight_class": "Middleweight",
-      "main_card": true,
-      "red": {
-        "name": "Israel Adesanya",
-        "odds": 1.594
-      },
-      "blue": {
-        "name": "Roman Kopylov",
-        "odds": 2.416
-      }
-    },
-    {
-      "id": "garry_amosov_2",
-      "order": 2,
-      "weight_class": "Welterweight",
-      "main_card": true,
-      "red": {
-        "name": "Ian Machado Garry",
-        "odds": 1.669
-      },
-      "blue": {
-        "name": "Yaroslav Amosov",
-        "odds": 2.257
-      }
-    },
-    {
-      "id": "riley_santos_3",
-      "order": 3,
-      "weight_class": "Featherweight",
-      "main_card": true,
-      "red": {
-        "name": "Luke Riley",
-        "odds": 1.806
-      },
-      "blue": {
-        "name": "Gabriel Santos",
-        "odds": 2.037
-      }
-    },
-    {
-      "id": "chokheli_dulatov_4",
-      "order": 4,
-      "weight_class": "Welterweight",
-      "main_card": true,
-      "red": {
-        "name": "Levan Chokheli",
-        "odds": 2.323
-      },
-      "blue": {
-        "name": "Islam Dulatov",
-        "odds": 1.635
-      }
-    },
-    {
-      "id": "santos_abdullaev_5",
-      "order": 5,
       "weight_class": "Lightweight",
       "main_card": true,
       "red": {
-        "name": "Mairon Santos",
-        "odds": 3.469
-      },
-      "blue": {
-        "name": "Akbar Abdullaev",
-        "odds": 1.327
-      }
-    },
-    {
-      "id": "tuchalov_cutelaba_6",
-      "order": 6,
-      "weight_class": "Light Heavyweight",
-      "main_card": true,
-      "red": {
-        "name": "Magomed Tuchalov",
-        "odds": 1.529
-      },
-      "blue": {
-        "name": "Ion Cutelaba",
-        "odds": 2.583
-      }
-    },
-    {
-      "id": "satybaldiev_gnizditskiy_7",
-      "order": 7,
-      "weight_class": "Light Heavyweight",
-      "main_card": false,
-      "red": {
-        "name": "Uran Satybaldiev",
+        "name": "Charles Oliveira",
         "odds": 1.672
       },
       "blue": {
-        "name": "Ivan Gnizditskiy",
-        "odds": 2.248
+        "name": "Diego Lopes",
+        "odds": 2.221
       }
     },
     {
-      "id": "hussein_sosa_8",
-      "order": 8,
-      "weight_class": "Bantamweight",
-      "main_card": false,
+      "id": "pereira_pavlovich_2",
+      "order": 2,
+      "weight_class": "Heavyweight",
+      "main_card": true,
       "red": {
-        "name": "Abdul Hussein",
-        "odds": 1.496
+        "name": "Alex Pereira",
+        "odds": 2.624
       },
       "blue": {
-        "name": "Hecher Sosa",
-        "odds": 2.689
+        "name": "Sergei Pavlovich",
+        "odds": 1.504
       }
     },
     {
-      "id": "rebecki_brener_9",
-      "order": 9,
+      "id": "moreno_johnson_3",
+      "order": 3,
+      "weight_class": "Flyweight",
+      "main_card": true,
+      "red": {
+        "name": "Brandon Moreno",
+        "odds": 1.467
+      },
+      "blue": {
+        "name": "Charles Johnson",
+        "odds": 2.725
+      }
+    },
+    {
+      "id": "pinas_ewert_4",
+      "order": 4,
+      "weight_class": "Light Heavyweight",
+      "main_card": true,
+      "red": {
+        "name": "Damian Pinas",
+        "odds": 1.105
+      },
+      "blue": {
+        "name": "Chris Ewert",
+        "odds": 6.834
+      }
+    },
+    {
+      "id": "phillips_ewing_5",
+      "order": 5,
+      "weight_class": "Bantamweight",
+      "main_card": true,
+      "red": {
+        "name": "Kyler Phillips",
+        "odds": 3.213
+      },
+      "blue": {
+        "name": "Ethyn Ewing",
+        "odds": 1.36
+      }
+    },
+    {
+      "id": "hooper_padilla_6",
+      "order": 6,
       "weight_class": "Lightweight",
       "main_card": false,
       "red": {
-        "name": "Mateusz Rebecki",
-        "odds": 1.708
+        "name": "Chase Hooper",
+        "odds": 2.899
       },
       "blue": {
-        "name": "Elves Brener",
-        "odds": 2.188
+        "name": "Chris Padilla",
+        "odds": 1.421
       }
     },
     {
-      "id": "rodrigues_duclos_10",
-      "order": 10,
-      "weight_class": "Middleweight",
-      "main_card": false,
-      "red": {
-        "name": "Modestino Rodrigues",
-        "odds": 2.029
-      },
-      "blue": {
-        "name": "Matthieu Duclos",
-        "odds": 1.811
-      }
-    },
-    {
-      "id": "silva_filho_11",
-      "order": 11,
-      "weight_class": "Flyweight",
-      "main_card": false,
-      "red": {
-        "name": "Bruno Silva",
-        "odds": 2.164
-      },
-      "blue": {
-        "name": "Jafel Filho",
-        "odds": 1.722
-      }
-    },
-    {
-      "id": "andrusca_osmanli_12",
-      "order": 12,
+      "id": "gutierrez_haddon_7",
+      "order": 7,
       "weight_class": "Bantamweight",
       "main_card": false,
       "red": {
-        "name": "Pavel Andrusca",
-        "odds": 1.739
+        "name": "Chris Gutierrez",
+        "odds": 3.551
       },
       "blue": {
-        "name": "Mahammadali Osmanli",
-        "odds": 2.131
+        "name": "Cody Haddon",
+        "odds": 1.303
       }
     },
     {
-      "id": "tulio_park_13",
-      "order": 13,
-      "weight_class": "Middleweight",
+      "id": "pasley_tafa_8",
+      "order": 8,
+      "weight_class": "Light Heavyweight",
       "main_card": false,
       "red": {
-        "name": "Marco Tulio",
-        "odds": 1.517
+        "name": "Quentin Pasley",
+        "odds": 1.275
       },
       "blue": {
-        "name": "JunYong Park",
-        "odds": 2.621
+        "name": "Junior Tafa",
+        "odds": 3.788
       }
     },
     {
-      "id": "daniyalbekov_bryczek_14",
-      "order": 14,
-      "weight_class": "Middleweight",
+      "id": "cavalcanti_montague_9",
+      "order": 9,
+      "weight_class": "Women's Bantamweight",
       "main_card": false,
       "red": {
-        "name": "Anvarbek Daniyalbekov",
-        "odds": 1.349
+        "name": "Jacqueline Cavalcanti",
+        "odds": 2.248
       },
       "blue": {
-        "name": "Robert Bryczek",
-        "odds": 3.314
+        "name": "Michelle Montague",
+        "odds": 1.661
+      }
+    },
+    {
+      "id": "conceicao_rojas_10",
+      "order": 10,
+      "weight_class": "Flyweight",
+      "main_card": false,
+      "red": {
+        "name": "Roque Conceicao",
+        "odds": 1.425
+      },
+      "blue": {
+        "name": "Nilson Rojas",
+        "odds": 2.883
       }
     }
   ]
