@@ -9,12 +9,12 @@
       "red": {
         "name": "Charles Oliveira",
         "record": "37-11-0",
-        "odds": 1.672
+        "odds": 1.655
       },
       "blue": {
         "name": "Diego Lopes",
         "record": "28-8-0",
-        "odds": 2.221
+        "odds": 2.268
       },
       "model_prob_red": 0.441
     },
@@ -25,14 +25,14 @@
       "red": {
         "name": "Alex Pereira",
         "record": "13-4-0",
-        "odds": 2.624
+        "odds": 2.488
       },
       "blue": {
         "name": "Sergei Pavlovich",
         "record": "21-3-0",
-        "odds": 1.504
+        "odds": 1.555
       },
-      "model_prob_red": 0.5279
+      "model_prob_red": 0.37660000000000005
     },
     {
       "id": "moreno_johnson_3",
@@ -41,46 +41,46 @@
       "red": {
         "name": "Brandon Moreno",
         "record": "24-10-2",
-        "odds": 1.467
+        "odds": 1.417
       },
       "blue": {
         "name": "Charles Johnson",
         "record": "20-9-0",
-        "odds": 2.725
+        "odds": 2.942
       },
       "model_prob_red": 0.6692
     },
     {
-      "id": "pinas_ewert_4",
+      "id": "green_gordon_4",
       "order": 4,
+      "weight_class": "Catch Weight",
+      "red": {
+        "name": "King Green",
+        "record": "36-18-1",
+        "odds": 1.422
+      },
+      "blue": {
+        "name": "Jared Gordon",
+        "record": "21-10-0",
+        "odds": 2.924
+      },
+      "model_prob_red": 0.685
+    },
+    {
+      "id": "pinas_ewert_5",
+      "order": 5,
       "weight_class": "Light Heavyweight",
       "red": {
         "name": "Damian Pinas",
         "record": "11-1-0",
-        "odds": 1.105
+        "odds": 1.074
       },
       "blue": {
         "name": "Chris Ewert",
-        "record": "7-1-0",
-        "odds": 6.834
+        "record": "9-2-0",
+        "odds": 8.728
       },
       "model_prob_red": null
-    },
-    {
-      "id": "phillips_ewing_5",
-      "order": 5,
-      "weight_class": "Bantamweight",
-      "red": {
-        "name": "Kyler Phillips",
-        "record": "12-5-0",
-        "odds": 3.213
-      },
-      "blue": {
-        "name": "Ethyn Ewing",
-        "record": "10-2-0",
-        "odds": 1.36
-      },
-      "model_prob_red": 0.4295
     }
   ]
 }

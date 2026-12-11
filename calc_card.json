@@ -9,11 +9,11 @@
       "main_card": true,
       "red": {
         "name": "Charles Oliveira",
-        "odds": 1.672
+        "odds": 1.655
       },
       "blue": {
         "name": "Diego Lopes",
-        "odds": 2.221
+        "odds": 2.268
       }
     },
     {
@@ -23,11 +23,11 @@
       "main_card": true,
       "red": {
         "name": "Alex Pereira",
-        "odds": 2.624
+        "odds": 2.488
       },
       "blue": {
         "name": "Sergei Pavlovich",
-        "odds": 1.504
+        "odds": 1.555
       }
     },
     {
@@ -37,109 +37,151 @@
       "main_card": true,
       "red": {
         "name": "Brandon Moreno",
-        "odds": 1.467
+        "odds": 1.417
       },
       "blue": {
         "name": "Charles Johnson",
-        "odds": 2.725
+        "odds": 2.942
       }
     },
     {
-      "id": "pinas_ewert_4",
+      "id": "green_gordon_4",
       "order": 4,
+      "weight_class": "Catch Weight",
+      "main_card": true,
+      "red": {
+        "name": "King Green",
+        "odds": 1.422
+      },
+      "blue": {
+        "name": "Jared Gordon",
+        "odds": 2.924
+      }
+    },
+    {
+      "id": "pinas_ewert_5",
+      "order": 5,
       "weight_class": "Light Heavyweight",
       "main_card": true,
       "red": {
         "name": "Damian Pinas",
-        "odds": 1.105
+        "odds": 1.074
       },
       "blue": {
         "name": "Chris Ewert",
-        "odds": 6.834
+        "odds": 8.728
       }
     },
     {
-      "id": "phillips_ewing_5",
-      "order": 5,
+      "id": "phillips_ewing_6",
+      "order": 6,
       "weight_class": "Bantamweight",
-      "main_card": true,
+      "main_card": false,
       "red": {
         "name": "Kyler Phillips",
-        "odds": 3.213
+        "odds": 3.253
       },
       "blue": {
         "name": "Ethyn Ewing",
-        "odds": 1.36
+        "odds": 1.355
       }
     },
     {
-      "id": "hooper_padilla_6",
-      "order": 6,
+      "id": "hooper_padilla_7",
+      "order": 7,
       "weight_class": "Lightweight",
       "main_card": false,
       "red": {
         "name": "Chase Hooper",
-        "odds": 2.899
+        "odds": 2.53
       },
       "blue": {
         "name": "Chris Padilla",
-        "odds": 1.421
+        "odds": 1.541
       }
     },
     {
-      "id": "gutierrez_haddon_7",
-      "order": 7,
+      "id": "gutierrez_haddon_8",
+      "order": 8,
       "weight_class": "Bantamweight",
       "main_card": false,
       "red": {
         "name": "Chris Gutierrez",
-        "odds": 3.551
+        "odds": 3.732
       },
       "blue": {
         "name": "Cody Haddon",
-        "odds": 1.303
+        "odds": 1.287
       }
     },
     {
-      "id": "pasley_tafa_8",
-      "order": 8,
+      "id": "pasley_tafa_9",
+      "order": 9,
       "weight_class": "Light Heavyweight",
       "main_card": false,
       "red": {
         "name": "Quentin Pasley",
-        "odds": 1.275
+        "odds": 1.284
       },
       "blue": {
         "name": "Junior Tafa",
-        "odds": 3.788
+        "odds": 3.748
       }
     },
     {
-      "id": "cavalcanti_montague_9",
-      "order": 9,
+      "id": "cavalcanti_montague_10",
+      "order": 10,
       "weight_class": "Women's Bantamweight",
       "main_card": false,
       "red": {
         "name": "Jacqueline Cavalcanti",
-        "odds": 2.248
+        "odds": 2.343
       },
       "blue": {
         "name": "Michelle Montague",
-        "odds": 1.661
+        "odds": 1.618
       }
     },
     {
-      "id": "conceicao_rojas_10",
-      "order": 10,
+      "id": "wellmaker_yannis_11",
+      "order": 11,
+      "weight_class": "Featherweight",
+      "main_card": false,
+      "red": {
+        "name": "Malcolm Wellmaker",
+        "odds": 1.624
+      },
+      "blue": {
+        "name": "John Yannis",
+        "odds": 2.328
+      }
+    },
+    {
+      "id": "hill_dyer_12",
+      "order": 12,
+      "weight_class": "Women's Strawweight",
+      "main_card": false,
+      "red": {
+        "name": "Angela Hill",
+        "odds": 3.132
+      },
+      "blue": {
+        "name": "Shanelle Dyer",
+        "odds": 1.377
+      }
+    },
+    {
+      "id": "conceicao_rojas_13",
+      "order": 13,
       "weight_class": "Flyweight",
       "main_card": false,
       "red": {
         "name": "Roque Conceicao",
-        "odds": 1.425
+        "odds": 1.462
       },
       "blue": {
         "name": "Nilson Rojas",
-        "odds": 2.883
+        "odds": 2.773
       }
     }
   ]
